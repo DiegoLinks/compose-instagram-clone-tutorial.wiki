@@ -1,6 +1,6 @@
 # **Instagram Clone Tutorial (Android Jetpack Compose)**
 
-Aqui temos o código fonte de um tutorial gravado em vídeo disponibilizado gratuitamente no youtube: (o link será afixado em breve).
+Aqui temos o código fonte de um tutorial gravado em vídeo disponibilizado gratuitamente no youtube: https://www.youtube.com/watch?v=BqVtfqAxluM&list=PLkwgaJSkQE73zN-1VRuAOwOn4yW6qp5s-
 
 Conteúdo em português voltado pro público brasileiro e lusófono em geral.
 
